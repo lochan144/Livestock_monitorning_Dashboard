@@ -354,4 +354,27 @@
       opacity: 0.7;
     }
   }
+
+  @supports (-webkit-touch-callout: none) {
+    .h-screen {
+      min-height: -webkit-fill-available;
+    }
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  * {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  input,
+  textarea {
+    -webkit-user-select: text;
+    user-select: text;
+  }
 }
